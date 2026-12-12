@@ -14,8 +14,8 @@ I build software for the web and for devices. My projects range from a planner t
 <a href="https://github.com/souravsharm/Secure-Connect"><img src="./cards/access.svg" width="390" alt="Secure Connect. A REST API that automates cardholder onboarding and offboarding in Gallagher Command Centre. Node.js · Express · Zod"></a>
 <a href="https://github.com/souravsharm/Time-management-system"><img src="./cards/roster.svg" width="390" alt="Staff rostering planner. A scheduler that handles overnight shifts, contracted hours and availability conflicts, with 16 test cases. TypeScript · Next.js · Vitest"></a>
 <a href="https://github.com/souravsharm/Smart_Vault_system"><img src="./cards/vault.svg" width="390" alt="Smart vault. A Raspberry Pi prototype that combines motion and distance readings to trigger alerts. Python · GPIO · IFTTT"></a>
-<a href="https://github.com/souravsharm/SIT723-CKD-Prognosis-using-temporal-data"><img src="./cards/kidney.svg" width="390" alt="Kidney disease research. Experiments comparing four classifiers on patient data over time, including evaluation on a second cohort. Python · scikit-learn · XGBoost"></a>
-<a href="https://github.com/souravsharm/SIT315-1"><img src="./cards/compute.svg" width="390" alt="Parallel computing. Implementations of matrix multiplication and quicksort exploring how work can be shared across threads and processes. C++ · OpenMP · MPI · OpenCL"></a>
+<a href="https://github.com/souravsharm/kidney-disease-progression-ml"><img src="./cards/kidney.svg" width="390" alt="Kidney disease research. Experiments comparing four classifiers on patient data over time, including evaluation on a second cohort. Python · scikit-learn · XGBoost"></a>
+<a href="https://github.com/souravsharm/parallel-computing-cpp"><img src="./cards/compute.svg" width="390" alt="Parallel computing. Implementations of matrix multiplication and quicksort exploring how work can be shared across threads and processes. C++ · OpenMP · MPI · OpenCL"></a>
 </p>
 
 ## Research
