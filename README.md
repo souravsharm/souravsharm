@@ -1,8 +1,8 @@
-![Sourav Sharma | Software, Robotics and IoT](./drone-blueprint.png)
+![Sourav Sharma | Software, Robotics and IoT](./header.svg)
 
-**Melbourne, Australia** · [Portfolio](https://sourav-portfolio-website-rzao.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/sourav-sharma01/)
+[Portfolio](https://sourav-portfolio-website-rzao.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/sourav-sharma01/)
 
-I’m Sourav, a software engineer and coding tutor in Melbourne. I build web applications and connected devices, from a shift planner that handles overnight rosters to a drone that responds to hand signals.
+I build software for the web and for devices. My projects range from a planner that handles overnight shifts to a drone that responds to hand signals. I also teach coding in Melbourne.
 
 **Software Engineering (Honours)** · Deakin University  
 **AWS Certified Solutions Architect** · Associate
